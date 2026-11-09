@@ -21,13 +21,9 @@ out/
 .turbo/
 
 # Environment files
-.env
-.env.test
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.*
 
 # Logs
 *.log
@@ -51,7 +47,6 @@ ehthumbs.db
 Desktop.ini
 
 # IDEs
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -91,3 +86,4 @@ scratch/
 
 # Scratch / throwaway one-off scripts (e.g. ones that reset the schema)
 scratch/
+config.bat
